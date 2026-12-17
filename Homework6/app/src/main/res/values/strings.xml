@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Homework #6</string>
+    <string name="start">Start</string>
+    <string name="cancel">Cancel</string>
+    <string name="idle">Idle</string>
+    <string name="_0">0%</string>
+    <string name="idle1">Idle</string>
+</resources>
